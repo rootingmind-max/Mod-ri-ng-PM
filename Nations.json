@@ -1,0 +1,869 @@
+[
+ {
+  "name": "Spectator",
+  "outerColor": [
+   255,
+   255,
+   255
+  ]
+ },
+ {
+  "name": "L Corp",
+  "leaderName": "Angela",
+  "adjective": [
+   "L Corp"
+  ],
+  "preferredVictoryType": "Scientific",
+  "personality": "Ashurbanipal",
+  "introduction": "Chào mừng đến với L Corp. Thành Phố đang chờ.",
+  "neutralHello": "Ngươi cần gì?",
+  "hateHello": "Biến đi.",
+  "declaringWar": "Ngươi sẽ biến mất khỏi Thành Phố.",
+  "attacked": "Ngươi chọn sai đối thủ rồi.",
+  "defeated": "Chúng ta... đã thất bại.",
+  "denounced": "Ngươi sẽ hối hận.",
+  "tradeRequest": "Một giao dịch chứ?",
+  "outerColor": [
+   0,
+   90,
+   160
+  ],
+  "innerColor": [
+   255,
+   255,
+   255
+  ],
+  "uniqueName": "Enkephalin Extraction Project",
+  "uniques": [
+   "[+2 Production] from [Enkephalin] tiles [in all cities]",
+   "[+10]% [Science] [in all cities]",
+   "When defeating a [{Barbarian} {Land}] unit, earn [10] Gold and recruit it <with [50]% chance>"
+  ],
+  "cities": [
+   "Facility Zero",
+   "Nest Sector A",
+   "Sephirah Hall",
+   "Containment Block",
+   "Control Team",
+   "Training Team",
+   "Welfare Team",
+   "Disciplinary Team"
+  ],
+  "spyNames": [
+   "Agent Alpha",
+   "Agent Beta",
+   "Agent Gamma",
+   "Agent Delta",
+   "Agent Epsilon"
+  ]
+ },
+ {
+  "name": "R Corp",
+  "leaderName": "Rabbit Commander",
+  "adjective": [
+   "R Corp"
+  ],
+  "preferredVictoryType": "Domination",
+  "personality": "Attila the Hun",
+  "introduction": "Chào mừng đến với R Corp. Thành Phố đang chờ.",
+  "neutralHello": "Ngươi cần gì?",
+  "hateHello": "Biến đi.",
+  "declaringWar": "Ngươi sẽ biến mất khỏi Thành Phố.",
+  "attacked": "Ngươi chọn sai đối thủ rồi.",
+  "defeated": "Chúng ta... đã thất bại.",
+  "denounced": "Ngươi sẽ hối hận.",
+  "tradeRequest": "Một giao dịch chứ?",
+  "outerColor": [
+   200,
+   40,
+   40
+  ],
+  "innerColor": [
+   255,
+   230,
+   230
+  ],
+  "uniqueName": "Rabbit Protocol",
+  "uniques": [
+   "[+50]% Production when constructing [Military] units [in all cities]",
+   "New [Military] units start with [10] XP [in all cities]"
+  ],
+  "cities": [
+   "Rabbit Base",
+   "Prey Hunt",
+   "Reindeer Camp",
+   "Hare Fortress",
+   "Stronghold R-4"
+  ],
+  "spyNames": [
+   "Agent Alpha",
+   "Agent Beta",
+   "Agent Gamma",
+   "Agent Delta",
+   "Agent Epsilon"
+  ]
+ },
+ {
+  "name": "W Corp",
+  "leaderName": "Wing Courier",
+  "adjective": [
+   "W Corp"
+  ],
+  "preferredVictoryType": "Diplomatic",
+  "personality": "Enrico Dandolo",
+  "introduction": "Chào mừng đến với W Corp. Thành Phố đang chờ.",
+  "neutralHello": "Ngươi cần gì?",
+  "hateHello": "Biến đi.",
+  "declaringWar": "Ngươi sẽ biến mất khỏi Thành Phố.",
+  "attacked": "Ngươi chọn sai đối thủ rồi.",
+  "defeated": "Chúng ta... đã thất bại.",
+  "denounced": "Ngươi sẽ hối hận.",
+  "tradeRequest": "Một giao dịch chứ?",
+  "outerColor": [
+   240,
+   200,
+   60
+  ],
+  "innerColor": [
+   40,
+   40,
+   40
+  ],
+  "uniqueName": "Warp Train",
+  "uniques": [
+   "[+1] Movement <for [Military] units>",
+   "[+2 Gold] [in all cities]",
+   "[+25]% [Gold] [in all cities] <during a Golden Age>"
+  ],
+  "cities": [
+   "Warp Hub",
+   "Train Station",
+   "Cargo Yard",
+   "Waypoint Nine",
+   "Express Terminal"
+  ],
+  "spyNames": [
+   "Agent Alpha",
+   "Agent Beta",
+   "Agent Gamma",
+   "Agent Delta",
+   "Agent Epsilon"
+  ]
+ },
+ {
+  "name": "K Corp",
+  "leaderName": "Kromer",
+  "adjective": [
+   "K Corp"
+  ],
+  "preferredVictoryType": "Domination",
+  "personality": "Hiawatha",
+  "introduction": "Chào mừng đến với K Corp. Thành Phố đang chờ.",
+  "neutralHello": "Ngươi cần gì?",
+  "hateHello": "Biến đi.",
+  "declaringWar": "Ngươi sẽ biến mất khỏi Thành Phố.",
+  "attacked": "Ngươi chọn sai đối thủ rồi.",
+  "defeated": "Chúng ta... đã thất bại.",
+  "denounced": "Ngươi sẽ hối hận.",
+  "tradeRequest": "Một giao dịch chứ?",
+  "outerColor": [
+   70,
+   160,
+   70
+  ],
+  "innerColor": [
+   240,
+   255,
+   240
+  ],
+  "uniqueName": "Kromer Regeneration",
+  "uniques": [
+   "[+15] HP when healing",
+   "[+10]% Strength <for [Military] units> <when defending>"
+  ],
+  "cities": [
+   "Kromer Tower",
+   "Cell Block",
+   "Regeneration Ward",
+   "Clinic K",
+   "Bug Nest"
+  ],
+  "spyNames": [
+   "Agent Alpha",
+   "Agent Beta",
+   "Agent Gamma",
+   "Agent Delta",
+   "Agent Epsilon"
+  ]
+ },
+ {
+  "name": "T Corp",
+  "leaderName": "Time Broker",
+  "adjective": [
+   "T Corp"
+  ],
+  "preferredVictoryType": "Cultural",
+  "personality": "Pedro II",
+  "introduction": "Chào mừng đến với T Corp. Thành Phố đang chờ.",
+  "neutralHello": "Ngươi cần gì?",
+  "hateHello": "Biến đi.",
+  "declaringWar": "Ngươi sẽ biến mất khỏi Thành Phố.",
+  "attacked": "Ngươi chọn sai đối thủ rồi.",
+  "defeated": "Chúng ta... đã thất bại.",
+  "denounced": "Ngươi sẽ hối hận.",
+  "tradeRequest": "Một giao dịch chứ?",
+  "outerColor": [
+   120,
+   90,
+   200
+  ],
+  "innerColor": [
+   255,
+   255,
+   200
+  ],
+  "uniqueName": "Time Dilation",
+  "uniques": [
+   "[+100]% Golden Age length",
+   "[+100]% [Production] [in all cities] <during a Golden Age>",
+   "[+50]% [Gold] [in all cities] <during a Golden Age>"
+  ],
+  "cities": [
+   "Chronos",
+   "Hourglass",
+   "Time Vault",
+   "Dial Sector",
+   "Eternal Moment"
+  ],
+  "spyNames": [
+   "Agent Alpha",
+   "Agent Beta",
+   "Agent Gamma",
+   "Agent Delta",
+   "Agent Epsilon"
+  ]
+ },
+ {
+  "name": "N Corp",
+  "leaderName": "Hammer Prophet",
+  "adjective": [
+   "N Corp"
+  ],
+  "preferredVictoryType": "Domination",
+  "personality": "Isabella",
+  "introduction": "Chào mừng đến với N Corp. Thành Phố đang chờ.",
+  "neutralHello": "Ngươi cần gì?",
+  "hateHello": "Biến đi.",
+  "declaringWar": "Ngươi sẽ biến mất khỏi Thành Phố.",
+  "attacked": "Ngươi chọn sai đối thủ rồi.",
+  "defeated": "Chúng ta... đã thất bại.",
+  "denounced": "Ngươi sẽ hối hận.",
+  "tradeRequest": "Một giao dịch chứ?",
+  "outerColor": [
+   90,
+   90,
+   90
+  ],
+  "innerColor": [
+   255,
+   150,
+   150
+  ],
+  "uniqueName": "Nail and Hammer",
+  "uniques": [
+   "Earn [50]% of killed [Military] unit's [Strength] as [Faith]",
+   "Gain a free [Shrine] [in all cities]",
+   "[+10 Food, +10 Production] [in cities following this religion]",
+   "[+15]% Strength <vs cities>"
+  ],
+  "cities": [
+   "Holy Nail",
+   "Hammer Cathedral",
+   "Mallet Chapel",
+   "Vow Sanctum",
+   "Zealot Keep"
+  ],
+  "spyNames": [
+   "Agent Alpha",
+   "Agent Beta",
+   "Agent Gamma",
+   "Agent Delta",
+   "Agent Epsilon"
+  ]
+ },
+ {
+  "name": "The Library",
+  "leaderName": "Librarian Angela",
+  "adjective": [
+   "Library"
+  ],
+  "preferredVictoryType": "Cultural",
+  "personality": "Ramesses II",
+  "introduction": "Chào mừng đến với The Library. Thành Phố đang chờ.",
+  "neutralHello": "Ngươi cần gì?",
+  "hateHello": "Biến đi.",
+  "declaringWar": "Ngươi sẽ biến mất khỏi Thành Phố.",
+  "attacked": "Ngươi chọn sai đối thủ rồi.",
+  "defeated": "Chúng ta... đã thất bại.",
+  "denounced": "Ngươi sẽ hối hận.",
+  "tradeRequest": "Một giao dịch chứ?",
+  "outerColor": [
+   120,
+   50,
+   20
+  ],
+  "innerColor": [
+   255,
+   225,
+   170
+  ],
+  "uniqueName": "Books of Ruina",
+  "uniques": [
+   "[+3 Culture] [in all cities]",
+   "[+25]% Great Person generation [in all cities]",
+   "[+25]% Strength <for [All] units> <when defending> <when fighting in [Friendly Land] tiles>"
+  ],
+  "cities": [
+   "Backstreet Library",
+   "Invitation Hall",
+   "Floor of Language",
+   "Floor of History",
+   "Floor of Technological Sciences"
+  ],
+  "spyNames": [
+   "Agent Alpha",
+   "Agent Beta",
+   "Agent Gamma",
+   "Agent Delta",
+   "Agent Epsilon"
+  ]
+ },
+ {
+  "name": "The Thumb",
+  "leaderName": "Thumb Boss",
+  "adjective": [
+   "Thumb"
+  ],
+  "preferredVictoryType": "Domination",
+  "personality": "Napoleon",
+  "introduction": "Chào mừng đến với The Thumb. Thành Phố đang chờ.",
+  "neutralHello": "Ngươi cần gì?",
+  "hateHello": "Biến đi.",
+  "declaringWar": "Ngươi sẽ biến mất khỏi Thành Phố.",
+  "attacked": "Ngươi chọn sai đối thủ rồi.",
+  "defeated": "Chúng ta... đã thất bại.",
+  "denounced": "Ngươi sẽ hối hận.",
+  "tradeRequest": "Một giao dịch chứ?",
+  "outerColor": [
+   20,
+   20,
+   20
+  ],
+  "innerColor": [
+   220,
+   30,
+   30
+  ],
+  "uniqueName": "Thumb Discipline",
+  "uniques": [
+   "[+15]% Strength <for [Military] units> <when adjacent to a [Military] unit>",
+   "[+20]% Strength <for [Military] units> <when defending>"
+  ],
+  "cities": [
+   "Thumb East",
+   "Thumb South",
+   "Thumb North",
+   "Thumb West",
+   "Soldato Barracks"
+  ],
+  "spyNames": [
+   "Agent Alpha",
+   "Agent Beta",
+   "Agent Gamma",
+   "Agent Delta",
+   "Agent Epsilon"
+  ]
+ },
+ {
+  "name": "The Index",
+  "leaderName": "Index Proxy",
+  "adjective": [
+   "Index"
+  ],
+  "preferredVictoryType": "Diplomatic",
+  "personality": "Theodora",
+  "introduction": "Chào mừng đến với The Index. Thành Phố đang chờ.",
+  "neutralHello": "Ngươi cần gì?",
+  "hateHello": "Biến đi.",
+  "declaringWar": "Ngươi sẽ biến mất khỏi Thành Phố.",
+  "attacked": "Ngươi chọn sai đối thủ rồi.",
+  "defeated": "Chúng ta... đã thất bại.",
+  "denounced": "Ngươi sẽ hối hận.",
+  "tradeRequest": "Một giao dịch chứ?",
+  "outerColor": [
+   60,
+   60,
+   60
+  ],
+  "innerColor": [
+   200,
+   160,
+   255
+  ],
+  "uniqueName": "Index Missions",
+  "uniques": [
+   "[+1 Faith] [in all cities]",
+   "[+1 Gold] [in all cities]",
+   "Earn [50]% of killed [Military] unit's [Strength] as [Faith]"
+  ],
+  "cities": [
+   "Index HQ",
+   "Sealed Hall",
+   "Proxy Office",
+   "Cipher Ward",
+   "Whisper Lane"
+  ],
+  "spyNames": [
+   "Agent Alpha",
+   "Agent Beta",
+   "Agent Gamma",
+   "Agent Delta",
+   "Agent Epsilon"
+  ]
+ },
+ {
+  "name": "The Middle",
+  "leaderName": "Middle Veteran",
+  "adjective": [
+   "Middle"
+  ],
+  "preferredVictoryType": "Domination",
+  "personality": "Gandhi",
+  "introduction": "Chào mừng đến với The Middle. Thành Phố đang chờ.",
+  "neutralHello": "Ngươi cần gì?",
+  "hateHello": "Biến đi.",
+  "declaringWar": "Ngươi sẽ biến mất khỏi Thành Phố.",
+  "attacked": "Ngươi chọn sai đối thủ rồi.",
+  "defeated": "Chúng ta... đã thất bại.",
+  "denounced": "Ngươi sẽ hối hận.",
+  "tradeRequest": "Một giao dịch chứ?",
+  "outerColor": [
+   110,
+   110,
+   110
+  ],
+  "innerColor": [
+   255,
+   255,
+   255
+  ],
+  "uniqueName": "Retaliation",
+  "uniques": [
+   "[+25]% Strength <for [All] units> <when fighting in [Friendly Land] tiles>",
+   "New [Military] units start with [15] XP [in all cities]"
+  ],
+  "cities": [
+   "Middle Gate",
+   "Retribution Hill",
+   "Home Ground",
+   "Wall of Spite",
+   "Last Stand"
+  ],
+  "spyNames": [
+   "Agent Alpha",
+   "Agent Beta",
+   "Agent Gamma",
+   "Agent Delta",
+   "Agent Epsilon"
+  ]
+ },
+ {
+  "name": "The Ring",
+  "leaderName": "Ring Painter",
+  "adjective": [
+   "Ring"
+  ],
+  "preferredVictoryType": "Cultural",
+  "personality": "Wu Zetian",
+  "introduction": "Chào mừng đến với The Ring. Thành Phố đang chờ.",
+  "neutralHello": "Ngươi cần gì?",
+  "hateHello": "Biến đi.",
+  "declaringWar": "Ngươi sẽ biến mất khỏi Thành Phố.",
+  "attacked": "Ngươi chọn sai đối thủ rồi.",
+  "defeated": "Chúng ta... đã thất bại.",
+  "denounced": "Ngươi sẽ hối hận.",
+  "tradeRequest": "Một giao dịch chứ?",
+  "outerColor": [
+   219,
+   114,
+   152
+  ],
+  "innerColor": [
+   255,
+   255,
+   255
+  ],
+  "uniqueName": "Art of the Kill",
+  "uniques": [
+   "Gain [30] [Gold] <upon defeating a [Military] unit>",
+   "Earn [100]% of killed [Military] unit's [Strength] as [Culture]"
+  ],
+  "cities": [
+   "Ring Atelier",
+   "Canvas Street",
+   "Brush Alley",
+   "Pigment Row",
+   "Gallery of Spoils"
+  ],
+  "spyNames": [
+   "Agent Alpha",
+   "Agent Beta",
+   "Agent Gamma",
+   "Agent Delta",
+   "Agent Epsilon"
+  ]
+ },
+ {
+  "name": "The Pinky",
+  "leaderName": "Pinky Liaison",
+  "adjective": [
+   "Pinky"
+  ],
+  "preferredVictoryType": "Diplomatic",
+  "personality": "Elizabeth",
+  "introduction": "Chào mừng đến với The Pinky. Thành Phố đang chờ.",
+  "neutralHello": "Ngươi cần gì?",
+  "hateHello": "Biến đi.",
+  "declaringWar": "Ngươi sẽ biến mất khỏi Thành Phố.",
+  "attacked": "Ngươi chọn sai đối thủ rồi.",
+  "defeated": "Chúng ta... đã thất bại.",
+  "denounced": "Ngươi sẽ hối hận.",
+  "tradeRequest": "Một giao dịch chứ?",
+  "outerColor": [
+   29,
+   162,
+   162
+  ],
+  "innerColor": [
+   255,
+   255,
+   255
+  ],
+  "uniqueName": "Allied Strength",
+  "uniques": [
+   "[+20]% Strength <when fighting in [Foreign Land] tiles>",
+   "Resting point for Influence with City-States is increased by [20]",
+   "[-33]% City-State Influence degradation",
+   "[+1] Sight <for [{Military} {Land}] units>"
+  ],
+  "cities": [
+   "Pinky Relay",
+   "Dispatch Corner",
+   "Courier Row",
+   "Signal Tower",
+   "Outer Watch"
+  ],
+  "spyNames": [
+   "Agent Alpha",
+   "Agent Beta",
+   "Agent Gamma",
+   "Agent Delta",
+   "Agent Epsilon"
+  ]
+ },
+ {
+  "name": "Limbus Company",
+  "leaderName": "Dante",
+  "adjective": [
+   "Limbus"
+  ],
+  "preferredVictoryType": "Domination",
+  "personality": "Napoleon",
+  "introduction": "Chào mừng đến với Limbus Company. Thành Phố đang chờ.",
+  "neutralHello": "Ngươi cần gì?",
+  "hateHello": "Biến đi.",
+  "declaringWar": "Ngươi sẽ biến mất khỏi Thành Phố.",
+  "attacked": "Ngươi chọn sai đối thủ rồi.",
+  "defeated": "Chúng ta... đã thất bại.",
+  "denounced": "Ngươi sẽ hối hận.",
+  "tradeRequest": "Một giao dịch chứ?",
+  "outerColor": [
+   200,
+   170,
+   40
+  ],
+  "innerColor": [
+   20,
+   20,
+   20
+  ],
+  "uniqueName": "Twelve Sinners",
+  "uniques": [
+   "[+10]% Strength <for [Military] units>",
+   "Earn [50]% of killed [Military] unit's [Strength] as [Faith]"
+  ],
+  "cities": [
+   "Limbus Bus",
+   "Sinner Depot",
+   "Mephistopheles",
+   "Canto I",
+   "Canto II",
+   "Canto III"
+  ],
+  "spyNames": [
+   "Agent Alpha",
+   "Agent Beta",
+   "Agent Gamma",
+   "Agent Delta",
+   "Agent Epsilon"
+  ]
+ },
+ {
+  "name": "Hana Association",
+  "adjective": [
+   "Hana"
+  ],
+  "cityStateType": "Cultured",
+  "declaringWar": "Ngươi đã chọn sai đối thủ.",
+  "attacked": "Chuyện này sẽ không bị bỏ qua.",
+  "defeated": "Văn phòng đã sụp đổ...",
+  "outerColor": [
+   90,
+   90,
+   100
+  ],
+  "innerColor": [
+   230,
+   230,
+   230
+  ],
+  "cities": [
+   "Hana Association Office"
+  ]
+ },
+ {
+  "name": "Zwei Association",
+  "adjective": [
+   "Zwei"
+  ],
+  "cityStateType": "Militaristic",
+  "declaringWar": "Ngươi đã chọn sai đối thủ.",
+  "attacked": "Chuyện này sẽ không bị bỏ qua.",
+  "defeated": "Văn phòng đã sụp đổ...",
+  "outerColor": [
+   90,
+   90,
+   100
+  ],
+  "innerColor": [
+   230,
+   230,
+   230
+  ],
+  "cities": [
+   "Zwei Association Office"
+  ]
+ },
+ {
+  "name": "Liu Association",
+  "adjective": [
+   "Liu"
+  ],
+  "cityStateType": "Mercantile",
+  "declaringWar": "Ngươi đã chọn sai đối thủ.",
+  "attacked": "Chuyện này sẽ không bị bỏ qua.",
+  "defeated": "Văn phòng đã sụp đổ...",
+  "outerColor": [
+   90,
+   90,
+   100
+  ],
+  "innerColor": [
+   230,
+   230,
+   230
+  ],
+  "cities": [
+   "Liu Association Office"
+  ]
+ },
+ {
+  "name": "Seven Association",
+  "adjective": [
+   "Seven"
+  ],
+  "cityStateType": "Militaristic",
+  "declaringWar": "Ngươi đã chọn sai đối thủ.",
+  "attacked": "Chuyện này sẽ không bị bỏ qua.",
+  "defeated": "Văn phòng đã sụp đổ...",
+  "outerColor": [
+   90,
+   90,
+   100
+  ],
+  "innerColor": [
+   230,
+   230,
+   230
+  ],
+  "cities": [
+   "Seven Association Office"
+  ]
+ },
+ {
+  "name": "Cinq Association",
+  "adjective": [
+   "Cinq"
+  ],
+  "cityStateType": "Cultured",
+  "declaringWar": "Ngươi đã chọn sai đối thủ.",
+  "attacked": "Chuyện này sẽ không bị bỏ qua.",
+  "defeated": "Văn phòng đã sụp đổ...",
+  "outerColor": [
+   90,
+   90,
+   100
+  ],
+  "innerColor": [
+   230,
+   230,
+   230
+  ],
+  "cities": [
+   "Cinq Association Office"
+  ]
+ },
+ {
+  "name": "Shi Association",
+  "adjective": [
+   "Shi"
+  ],
+  "cityStateType": "Maritime",
+  "declaringWar": "Ngươi đã chọn sai đối thủ.",
+  "attacked": "Chuyện này sẽ không bị bỏ qua.",
+  "defeated": "Văn phòng đã sụp đổ...",
+  "outerColor": [
+   90,
+   90,
+   100
+  ],
+  "innerColor": [
+   230,
+   230,
+   230
+  ],
+  "cities": [
+   "Shi Association Office"
+  ]
+ },
+ {
+  "name": "Rosespanner Workshop",
+  "adjective": [
+   "Rosespanner"
+  ],
+  "cityStateType": "Mercantile",
+  "declaringWar": "Ngươi đã chọn sai đối thủ.",
+  "attacked": "Chuyện này sẽ không bị bỏ qua.",
+  "defeated": "Văn phòng đã sụp đổ...",
+  "outerColor": [
+   90,
+   90,
+   100
+  ],
+  "innerColor": [
+   230,
+   230,
+   230
+  ],
+  "cities": [
+   "Rosespanner Workshop Office"
+  ]
+ },
+ {
+  "name": "Mook Workshop",
+  "adjective": [
+   "Mook"
+  ],
+  "cityStateType": "Mercantile",
+  "declaringWar": "Ngươi đã chọn sai đối thủ.",
+  "attacked": "Chuyện này sẽ không bị bỏ qua.",
+  "defeated": "Văn phòng đã sụp đổ...",
+  "outerColor": [
+   90,
+   90,
+   100
+  ],
+  "innerColor": [
+   230,
+   230,
+   230
+  ],
+  "cities": [
+   "Mook Workshop Office"
+  ]
+ },
+ {
+  "name": "Blade Lineage",
+  "adjective": [
+   "Blade"
+  ],
+  "cityStateType": "Militaristic",
+  "declaringWar": "Ngươi đã chọn sai đối thủ.",
+  "attacked": "Chuyện này sẽ không bị bỏ qua.",
+  "defeated": "Văn phòng đã sụp đổ...",
+  "outerColor": [
+   90,
+   90,
+   100
+  ],
+  "innerColor": [
+   230,
+   230,
+   230
+  ],
+  "cities": [
+   "Blade Lineage Office"
+  ]
+ },
+ {
+  "name": "Kurokumo Clan",
+  "adjective": [
+   "Kurokumo"
+  ],
+  "cityStateType": "Militaristic",
+  "declaringWar": "Ngươi đã chọn sai đối thủ.",
+  "attacked": "Chuyện này sẽ không bị bỏ qua.",
+  "defeated": "Văn phòng đã sụp đổ...",
+  "outerColor": [
+   90,
+   90,
+   100
+  ],
+  "innerColor": [
+   230,
+   230,
+   230
+  ],
+  "cities": [
+   "Kurokumo Clan Office"
+  ]
+ },
+ {
+  "name": "Barbarians",
+  "outerColor": [
+   0,
+   0,
+   0
+  ],
+  "innerColor": [
+   185,
+   12,
+   12
+  ],
+  "uniques": [
+   "Can only heal by pillaging",
+   "Excluded from map editor",
+   "[Water] units gain the [Unable to pillage tiles] promotion"
+  ]
+ }
+]
